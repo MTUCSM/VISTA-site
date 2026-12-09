@@ -1,0 +1,16 @@
+/* VISTA website styles */
+html{scroll-behavior:smooth}
+body{margin:0}
+img{max-width:100%}
+a{color:#17606E}a:hover{color:#0F4550}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.sec{padding:96px 0}
+.eb{margin:0 0 12px;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#17606E}
+.h2{margin:0 0 20px;font-family:'Space Grotesk',Arial,sans-serif;font-size:clamp(32px,4vw,44px);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.h3{margin:0;font-family:'Space Grotesk',Arial,sans-serif;font-size:22px;line-height:1.25;font-weight:600}
+.p{margin:0;font-size:17px;line-height:1.6;color:#4A4D55}
+.card{background:#FDFCFA;border:1px solid #E3E1DA;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.slot{width:100%;aspect-ratio:4/3;border-radius:12px;background:#E7E4DC;border:1px dashed #B5B1A6;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box;font-size:14px;color:#55585F}
+
+.p a{color:inherit}
+#contact a,#contact button{min-height:44px}
