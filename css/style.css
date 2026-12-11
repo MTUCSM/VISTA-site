@@ -14,3 +14,39 @@ a{color:#17606E}a:hover{color:#0F4550}
 
 .p a{color:inherit}
 #contact a,#contact button{min-height:44px}
+
+/* ---- Clickable case study cards ---- */
+.cs-link{display:flex;flex-direction:column;gap:16px;color:inherit;text-decoration:none;border-radius:16px;padding:12px;margin:-12px;transition:background .15s}
+.cs-link:hover,.cs-link:focus-visible{background:#F3F1EB;color:inherit}
+.cs-link:focus-visible{outline:3px solid #17606E;outline-offset:2px}
+.more{font-weight:600;font-size:15px}
+
+/* ---- Update cards that open an overlay ---- */
+.upd{cursor:pointer;border-radius:16px;padding:12px;margin:-12px;transition:background .15s}
+.upd:hover{background:#F3F1EB}
+.upd:focus-visible{outline:3px solid #17606E;outline-offset:2px}
+
+/* ---- Overlay cards ---- */
+dialog.modal{width:min(880px,calc(100% - 32px));max-height:calc(100vh - 48px);padding:0;border:none;border-radius:20px;background:#FDFCFA;color:#16181D;font-family:Inter,Arial,sans-serif;box-shadow:0 24px 64px rgba(22,24,29,.3)}
+dialog.modal::backdrop{background:rgba(22,24,29,.6)}
+.modal-body{padding:32px;display:flex;flex-direction:column;gap:16px}
+.modal-close{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:44px;height:44px;border-radius:50%;border:none;background:#16181D;color:#F6F5F1;font-size:24px;line-height:1;cursor:pointer;z-index:2}
+.modal-close:focus-visible{outline:3px solid #17606E;outline-offset:2px}
+.modal-img{width:100%;max-height:480px;object-fit:cover;border-radius:12px;display:block}
+.modal-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.modal-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#16181D}
+.video video,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ---- Case study pages ---- */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block;background:#E7E4DC}
+.gallery figcaption{font-size:14px;color:#55585F}
+.embed{position:relative;width:100%;aspect-ratio:16/10;border-radius:16px;overflow:hidden;border:1px solid #E3E1DA;background:#E7E4DC}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.btn{display:inline-block;background:#17606E;color:#F6F5F1;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:10px}
+.btn:hover{color:#F6F5F1;opacity:.92}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px}
+[hidden]{display:none !important}
